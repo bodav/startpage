@@ -1,6 +1,6 @@
 <script lang="ts">
-	import config from '$lib/config.json';
-	import type { StartpageConfig } from '$lib/types/config';
+	import config from '#lib/config.json';
+	import type { StartpageConfig } from '#lib/types/config.ts';
 	import LinkCell from './LinkCell.svelte';
 
 	const links = (config as StartpageConfig).links;

@@ -1,9 +1,9 @@
 <script lang="ts">
-	import config from '$lib/config.json';
-	import type { StartpageConfig } from '$lib/types/config';
-	import Header from '$lib/components/Header.svelte';
-	import LinkGrid from '$lib/components/LinkGrid.svelte';
-	import Footer from '$lib/components/Footer.svelte';
+	import config from '#lib/config.json';
+	import type { StartpageConfig } from '#lib/types/config.ts';
+	import Header from '#lib/components/Header.svelte';
+	import LinkGrid from '#lib/components/LinkGrid.svelte';
+	import Footer from '#lib/components/Footer.svelte';
 
 	const startpageConfig = config as StartpageConfig;
 
