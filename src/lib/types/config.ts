@@ -4,12 +4,17 @@ export interface LinkItem {
 	icon: string;
 }
 
-export interface BackgroundConfig {
+export interface BackgroundImage {
 	url: string;
+}
+
+/** Image pools per theme; one is picked at random on load and on theme change. */
+export interface BackgroundConfig {
+	light: BackgroundImage[];
+	dark: BackgroundImage[];
 }
 
 export interface StartpageConfig {
 	background: BackgroundConfig;
-	internalUrl: string;
 	links: LinkItem[];
 }

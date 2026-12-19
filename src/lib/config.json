@@ -1,8 +1,64 @@
 {
 	"background": {
-		"url": "https://images.unsplash.com/photo-1784088912709-59a67c0c76f4?q=80&w=3435&auto=format&fit=crop"
+		"light": [
+			{
+				"url": "https://images.unsplash.com/photo-1792673943370-caae7d1893f6?q=80&w=2670&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+			},
+			{
+				"url": "https://images.unsplash.com/photo-1593763803214-d8dd436d9717?q=80&w=2670&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+			},
+			{
+				"url": "https://images.unsplash.com/photo-1554147090-e1221a04a025?q=80&w=2670&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+			},
+			{
+				"url": "https://images.unsplash.com/photo-1504768698754-83a2eef21732?q=80&w=2670&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+			},
+			{
+				"url": "https://images.unsplash.com/photo-1533664733275-8b7566eb8b4f?q=80&w=2670&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+			},
+			{
+				"url": "https://images.unsplash.com/photo-1762114974446-385ed570b26e?q=80&w=2670&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+			},
+			{
+				"url": "https://images.unsplash.com/photo-1530912780732-0d2507ded3e8?q=80&w=2670&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+			},
+			{
+				"url": "https://images.unsplash.com/photo-1527261460248-b0abfd14c0da?q=80&w=2670&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+			},
+			{
+				"url": "https://images.unsplash.com/photo-1668086620216-851f13fbce3b?q=80&w=2670&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+			}
+		],
+		"dark": [
+			{
+				"url": "https://images.unsplash.com/photo-1784088912709-59a67c0c76f4?q=80&w=3435&auto=format&fit=crop"
+			},
+			{
+				"url": "https://images.unsplash.com/photo-1793188023186-3000d7459d78?q=80&w=2670&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+			},
+			{
+				"url": "https://images.unsplash.com/photo-1765132875581-f09804ae1ba1?q=80&w=2670&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+			},
+			{
+				"url": "https://images.unsplash.com/photo-1496361751588-bdd9a3fcdd6f?q=80&w=2670&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+			},
+			{
+				"url": "https://images.unsplash.com/photo-1761847318700-15411e0599bf?q=80&w=2670&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+			},
+			{
+				"url": "https://images.unsplash.com/photo-1772289093105-b82221c0e13e?q=80&w=2670&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+			},
+			{
+				"url": "https://images.unsplash.com/photo-1502790671504-542ad42d5189?q=80&w=2670&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+			},
+			{
+				"url": "https://images.unsplash.com/photo-1705435896415-933b94be4ea5?q=80&w=2670&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+			},
+			{
+				"url": "https://images.unsplash.com/photo-1499289944739-7707f1ae6fbf?q=80&w=2670&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+			}
+		]
 	},
-	"internalUrl": "http://srv.internal",
 	"links": [
 		{
 			"title": "Github",
@@ -11,7 +67,7 @@
 		},
 		{
 			"title": "Reddit",
-			"url": "https://reddit.com",
+			"url": "https://www.reddit.com",
 			"icon": "reddit"
 		},
 		{
@@ -26,22 +82,27 @@
 		},
 		{
 			"title": "Youtube",
-			"url": "https://youtube.com",
+			"url": "https://www.youtube.com",
 			"icon": "youtube"
 		},
 		{
-			"title": "DMI",
-			"url": "https://www.dmi.dk/lokation/show/DK/2625070/Aabenraa/",
-			"icon": "dmi"
+			"title": "Claude",
+			"url": "https://claude.ai",
+			"icon": "claude"
+		},
+		{
+			"title": "Gemini",
+			"url": "https://gemini.google.com/",
+			"icon": "gemini"
 		},
 		{
 			"title": "Facebook",
-			"url": "https://facebook.com",
+			"url": "https://www.facebook.com",
 			"icon": "facebook"
 		},
 		{
 			"title": "DR/TV",
-			"url": "https://dr.dk/tv",
+			"url": "https://www.dr.dk/tv",
 			"icon": "dr"
 		},
 		{
@@ -56,13 +117,8 @@
 		},
 		{
 			"title": "Strava",
-			"url": "https://strava.com",
+			"url": "https://www.strava.com",
 			"icon": "strava"
-		},
-		{
-			"title": "Polar Flow",
-			"url": "https://flow.polar.com",
-			"icon": "polarflow"
 		}
 	]
 }
