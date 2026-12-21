@@ -5,6 +5,8 @@
 	import type { StartpageConfig } from '#lib/types/config.ts';
 	import Header from '#lib/components/Header.svelte';
 	import LinkGrid from '#lib/components/LinkGrid.svelte';
+	import Clock from '#lib/components/Clock.svelte';
+	import ClaudeSearch from '#lib/components/ClaudeSearch.svelte';
 
 	const startpageConfig = config as StartpageConfig;
 
@@ -62,8 +64,13 @@
 		<div class="row-start-1">
 			<Header />
 		</div>
-		<div class="row-start-2">
-			<LinkGrid />
+		<div class="row-start-2 flex flex-col items-center justify-center gap-8 pb-24 sm:pb-32">
+			<Clock />
+			<!-- w-fit sizes this column to the grid, so the search bar matches its width -->
+			<div class="flex w-fit flex-col gap-8 sm:gap-10">
+				<ClaudeSearch />
+				<LinkGrid />
+			</div>
 		</div>
 	</div>
 </div>
